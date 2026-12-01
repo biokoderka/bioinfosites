@@ -331,13 +331,19 @@
   .newsletter-inner h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin:6px 0 10px}
   .newsletter-inner p{color:var(--text2);max-width:560px;line-height:1.7}
   @media(max-width:640px){.newsletter-inner{padding:26px 22px!important}}
+  .cal-inner{background:linear-gradient(135deg,rgba(74,222,128,.08),rgba(255,45,155,.10))}
+  .cal-weeks{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}
+  .cal-weeks li{font-size:13px;color:var(--text2);border:1px solid var(--border2);border-radius:999px;padding:6px 12px;background:rgba(10,0,16,.4)}
+  .cal-weeks li b{color:var(--good);font-family:'DM Mono',monospace;font-weight:500;margin-right:6px}
 </style>
 </head>
 <body>
 
 <div id="top-banner">
-  ✦ Nie wiesz, jak możesz znaleźć idealną pracę w bioinformatyce? Umów 90-min konsultację z <b>@biokoderka</b>
-  <a href="https://www.naffy.io/biokoderka/konsultacja-kariery-bioinformatycznej" target="_blank" rel="noopener">Umów sesję →</a>
+  <span class="tb-cal">🎄 <b>Kalendarz bioinformatyczny</b>: 24 kroki od „nie wiem, od czego zacząć” do planu na 2027
+  <a href="https://www.naffy.io/biokoderka/kalendarz-bioinformatyczny-24-kroki-od-nie-wiem-od-czego-zaczac-do-planu-na-2027-how?utm_source=bioinfosites&utm_medium=referral&utm_campaign=kalendarz-2027&utm_content=top-banner" target="_blank" rel="noopener" data-umami-event="kalendarz-click" data-umami-event-place="top-banner">Zobacz kalendarz →</a></span>
+  <span class="tb-consult" hidden>✦ Nie wiesz, jak możesz znaleźć idealną pracę w bioinformatyce? Umów 90-min konsultację z <b>@biokoderka</b>
+  <a href="https://www.naffy.io/biokoderka/konsultacja-kariery-bioinformatycznej" target="_blank" rel="noopener">Umów sesję →</a></span>
   <span class="close" onclick="this.parentElement.style.display='none'">✕</span>
 </div>
 
@@ -421,6 +427,26 @@
       <div class="sb-stat"><b><span data-stat="uni.reviews">86</span></b><span>Opinii studentów</span></div>
     </div>
     <p class="stats-updated mono" id="stats-updated"></p>
+  </div>
+</section>
+
+<!-- ===== Kalendarz bioinformatyczny (grudzień 2026; chowa się sam od 2027-01-01) ===== -->
+<section class="newsletter-band cal-band" style="background:var(--bg3);">
+  <div class="section-inner" style="padding-top:28px;padding-bottom:12px;">
+  <div class="newsletter-inner cal-inner">
+    <div>
+      <div class="eyebrow" style="text-align:left;">🎄 nowość na grudzień</div>
+      <h2>Kalendarz bioinformatyczny: 24 kroki do planu na 2027</h2>
+      <p>Od „nie wiem, od czego zacząć” do konkretnego planu. 24 okienka, w każdym jedno praktyczne narzędzie na 10–20 minut. Codziennie otwieram jedno okienko na <b>@biokoderka</b>.</p>
+      <ul class="cal-weeks">
+        <li><b>Tydzień 1</b> Masz od czego zacząć</li>
+        <li><b>Tydzień 2</b> Uczysz się mądrze</li>
+        <li><b>Tydzień 3</b> Pierwsze małe zwycięstwa</li>
+        <li><b>Tydzień 4</b> Twój plan na 2027</li>
+      </ul>
+    </div>
+    <a class="pill nl-cta" href="https://www.naffy.io/biokoderka/kalendarz-bioinformatyczny-24-kroki-od-nie-wiem-od-czego-zaczac-do-planu-na-2027-how?utm_source=bioinfosites&utm_medium=referral&utm_campaign=kalendarz-2027&utm_content=home-band" target="_blank" rel="noopener" data-umami-event="kalendarz-click" data-umami-event-place="home-band">🎁 Zobacz kalendarz →</a>
+  </div>
   </div>
 </section>
 
@@ -817,7 +843,8 @@
     document.getElementById('nav-home').classList.toggle('active', page === 'home');
     document.getElementById('nav-about').classList.toggle('active', page === 'about');
     window.scrollTo({top:0, behavior:'instant'});
-    history.replaceState(null, '', '#' + page);
+    // home bez #home w adresie — inaczej przeglądarka przewija do #home i chowa górny baner
+    history.replaceState(null, '', page === 'home' ? location.pathname + location.search : '#' + page);
   }
   function toggleMobileNav(){
     document.getElementById('mobile-nav').classList.toggle('open');
@@ -829,5 +856,13 @@
 </script>
 
 
+<script>
+/* Kalendarz bioinformatyczny: promocja do końca 2026, potem wraca baner konsultacji */
+(function(){
+  if(new Date() < new Date('2027-01-01T00:00:00+01:00')) return;
+  document.querySelectorAll('.cal-band,#top-banner .tb-cal').forEach(function(el){el.remove();});
+  var c=document.querySelector('#top-banner .tb-consult'); if(c) c.hidden=false;
+})();
+</script>
 </body>
 </html>
