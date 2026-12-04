@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:35:26.773150+00:00",
+  "generated_at": "2026-12-04T14:29:56.916679+00:00",
   "jobs": {
     "total": 249,
     "archived": 1090,
@@ -27,21 +27,21 @@
     }
   },
   "news": {
-    "board_total": 132,
+    "board_total": 130,
     "board_types": {
       "Kursy stałe": 84,
-      "Meetupy": 4,
+      "Meetupy": 3,
       "Inne inicjatywy": 3,
-      "Kursy z terminem": 2,
+      "Kursy z terminem": 1,
       "Projekty": 5,
       "Staże": 34
     },
-    "board_courses_total": 86,
-    "research_total": 2006,
+    "board_courses_total": 85,
+    "research_total": 2027,
     "research_types": {
-      "Artykuły / preprinty": 1419,
-      "Branża": 367,
-      "Narzędzia": 219,
+      "Artykuły / preprinty": 1427,
+      "Branża": 377,
+      "Narzędzia": 222,
       "Granty": 1
     }
   },
