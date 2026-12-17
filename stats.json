@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:51:09.930462+00:00",
+  "generated_at": "2026-12-17T12:37:45.334035+00:00",
   "jobs": {
     "total": 274,
     "archived": 1140,
@@ -39,9 +39,9 @@
     "board_courses_total": 85,
     "research_total": 2073,
     "research_types": {
-      "Artykuły / preprinty": 1475,
-      "Branża": 389,
-      "Narzędzia": 204,
+      "Artykuły / preprinty": 1483,
+      "Branża": 383,
+      "Narzędzia": 202,
       "Granty": 5
     }
   },
