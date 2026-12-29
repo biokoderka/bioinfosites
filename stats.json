@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-28T15:52:26.750829+00:00",
+  "generated_at": "2026-12-29T14:43:02.851724+00:00",
   "jobs": {
-    "total": 319,
-    "archived": 1151,
+    "total": 259,
+    "archived": 1267,
     "geo": {
-      "USA": 119,
-      "Europe": 113,
-      "Other": 20,
-      "Remote": 15,
-      "Poland": 52
+      "USA": 120,
+      "Europe": 95,
+      "Other": 28,
+      "Remote": 14,
+      "Poland": 2
     },
     "sector": {
-      "Pharma/Biotech": 92,
-      "Academia": 158,
-      "Clinical": 61,
+      "Pharma/Biotech": 73,
+      "Academia": 139,
+      "Clinical": 36,
       "Startup": 5,
-      "Government/Public": 3
+      "Government/Public": 6
     },
     "seniority": {
-      "Mid": 154,
-      "Senior": 78,
-      "PostDoc": 55,
-      "PI/Lead": 22,
-      "Intern": 9,
-      "Junior": 1
+      "Mid": 129,
+      "Senior": 58,
+      "PostDoc": 47,
+      "PI/Lead": 15,
+      "Intern": 8,
+      "Junior": 2
     }
   },
   "news": {
@@ -37,12 +37,12 @@
       "Staże": 34
     },
     "board_courses_total": 85,
-    "research_total": 1968,
+    "research_total": 1998,
     "research_types": {
-      "Artykuły / preprinty": 1392,
-      "Branża": 341,
-      "Narzędzia": 230,
-      "Granty": 5
+      "Artykuły / preprinty": 1402,
+      "Branża": 343,
+      "Narzędzia": 235,
+      "Granty": 18
     }
   },
   "uni": {
